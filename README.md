@@ -1,4 +1,8 @@
-# DevOps Capstone Template
+# DevOps Capstone Project - Customer Accounts Microservice
+
+Owner: Jacob Abraham (GitHub: abrahamjc34)
+
+This project builds a Customer Accounts RESTful microservice (Create, Read, Update, Delete, List) using Agile planning, Test Driven Development, CI/CD, Docker, Kubernetes/OpenShift, and Tekton pipelines.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
