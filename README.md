@@ -1,5 +1,7 @@
 # DevOps Capstone Project - Customer Accounts Microservice
 
+![Build Status](https://github.com/abrahamjc34/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
 Owner: Jacob Abraham (GitHub: abrahamjc34)
 
 This project builds a Customer Accounts RESTful microservice (Create, Read, Update, Delete, List) using Agile planning, Test Driven Development, CI/CD, Docker, Kubernetes/OpenShift, and Tekton pipelines.
